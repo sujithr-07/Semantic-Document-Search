@@ -71,3 +71,8 @@ docs/_build/
 
 # Local configuration
 local_settings.py
+
+*.npz
+embeddings/
+vector_db/
+chroma_db/
