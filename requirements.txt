@@ -1,3 +1,8 @@
 pymupdf
 python-docx
 pytest
+tiktoken
+sentence-transformers
+numpy
+tqdm
+qdrant-client
